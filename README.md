@@ -2,7 +2,8 @@
 
 [![EU VIES Live Status](https://verify.dovafy.com/badge/vies.svg)](https://verify.dovafy.com/status)
 [![npm version](https://img.shields.io/npm/v/biz-verify-mcp.svg)](https://www.npmjs.com/package/biz-verify-mcp)
-[![Glama MCP Directory](https://img.shields.io/badge/Glama-MCP%20Server-0F4C5C)](https://glama.ai/mcp/connectors/com.dovafy.verify/biz-verify)
+[![dovafy-labs/biz-verify-mcp MCP server](https://glama.ai/mcp/servers/dovafy-labs/biz-verify-mcp/badges/score.svg)](https://glama.ai/mcp/servers/dovafy-labs/biz-verify-mcp)
+[![Glama MCP Connector](https://img.shields.io/badge/Glama-Remote%20Connector-0F4C5C)](https://glama.ai/mcp/connectors/com.dovafy.verify/biz-verify)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-com.dovafy.verify%2Fbiz--verify-166534)](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.dovafy.verify/biz-verify)
 
 Official lightweight stdio **Model Context Protocol (MCP)** client for **[BizVerify](https://verify.dovafy.com)** by **Dovafy Labs**.
