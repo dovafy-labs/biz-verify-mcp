@@ -1,0 +1,49 @@
+{
+  "name": "biz-verify-mcp",
+  "version": "1.0.0",
+  "description": "Official thin-shell Model Context Protocol (MCP) server for BizVerify: EU VIES VAT validation, global GLEIF LEI lookup, US SEC EDGAR issuers, multi-list sanctions screening (US OFAC SDN, UK FCDO, UN SC), and 108-country IBAN Mod-97 verification.",
+  "homepage": "https://verify.dovafy.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dovafy-labs/biz-verify-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dovafy-labs/biz-verify-mcp/issues"
+  },
+  "author": "Dovafy Labs <support@dovafy.com>",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "biz-verify-mcp": "bin/biz-verify-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md"
+  ],
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "kyb",
+    "vat",
+    "vies",
+    "lei",
+    "gleif",
+    "ofac",
+    "uk-fcdo",
+    "un-sanctions",
+    "sanctions",
+    "iban",
+    "compliance"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
+}
